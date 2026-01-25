@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.tmp
+*.log
+*.out.txt
+scripts/capture-params.txt
+overlays/
+*.rdc
+
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.db
